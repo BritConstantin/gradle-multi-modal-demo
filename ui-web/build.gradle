@@ -1,0 +1,20 @@
+plugins {
+    id 'java'
+}
+
+group = 'org.brit'
+version = '1.0-SNAPSHOT'
+
+repositories {
+    mavenCentral()
+}
+
+dependencies {
+    implementation project(':test-core')
+
+    implementation 'com.codeborne:selenide:7.6.0'
+}
+
+test {
+    useJUnitPlatform()
+}

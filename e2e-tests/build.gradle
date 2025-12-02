@@ -1,0 +1,15 @@
+plugins {
+    id 'application'
+}
+
+dependencies {
+    implementation project(':test-core')
+    implementation project(':api-client')
+    implementation project(':ui-web')
+    implementation project(':db-verifier')
+}
+
+application {
+    // Якщо хочеш мати main, але зазвичай тут тільки @Test
+    // mainClass = 'org.brit.e2e.Runner'
+}

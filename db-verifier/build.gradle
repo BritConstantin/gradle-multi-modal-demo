@@ -1,0 +1,23 @@
+plugins {
+    id 'java'
+}
+
+group = 'org.brit'
+version = '1.0-SNAPSHOT'
+
+repositories {
+    mavenCentral()
+}
+
+dependencies {
+    implementation project(':test-core')
+
+    // Наприклад, PostgreSQL + simple JDBC
+    implementation 'org.postgresql:postgresql:42.7.3'
+    implementation 'com.zaxxer:HikariCP:6.1.0'
+}
+
+
+test {
+    useJUnitPlatform()
+}

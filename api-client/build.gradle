@@ -1,0 +1,23 @@
+plugins {
+    id 'java'
+}
+
+group = 'org.brit'
+version = '1.0-SNAPSHOT'
+
+repositories {
+    mavenCentral()
+}
+
+dependencies {
+    implementation project(':test-core')
+
+    implementation 'io.rest-assured:rest-assured:5.5.0'
+    implementation 'com.fasterxml.jackson.core:jackson-databind:2.18.0'
+}
+
+
+
+test {
+    useJUnitPlatform()
+}

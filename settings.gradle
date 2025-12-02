@@ -1,0 +1,6 @@
+rootProject.name = 'aqa-multimodule-demo'
+include 'test-core'
+include 'api-client'
+include 'ui-web'
+include 'db-verifier'
+include 'e2e-tests'
